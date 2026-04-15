@@ -23,7 +23,30 @@ if (isset($_GET['sid']))
 //程式分類
 $ch = empty($_GET['ch']) ? 'default' : $_GET['ch'];
 switch($ch) {
-	case 'casereport_01':
+	case 'billing_method':
+		$title = "請款方式";
+		$sid = "view01";
+		$modal = $m_location."/sub_modal/project/func07/basicdata_ms/items.php";
+		include $modal;
+		$smarty->assign('show_center',$show_center);
+		$smarty->assign('xajax_javascript', $xajax->getJavascript('/xajax/'));
+		break;
+	case 'billing_method_add':
+		$title = "請款方式add";
+		$sid = "view01";
+		$modal = $m_location."/sub_modal/project/func07/basicdata_ms/items_add.php";
+		include $modal;
+		$smarty->assign('show_center',$show_center);
+		$smarty->assign('xajax_javascript', $xajax->getJavascript('/xajax/'));
+		break;
+	case 'billing_method_edit':
+		$title = "類別修改";
+		$sid = "view01";
+		$modal = $m_location."/sub_modal/project/func07/basicdata_ms/items_modify.php";
+		include $modal;
+		$smarty->assign('show_center',$show_center);
+		$smarty->assign('xajax_javascript', $xajax->getJavascript('/xajax/'));
+		break;
 	default:
 		if (empty($sid))
 			$sid = "mbpjitem";

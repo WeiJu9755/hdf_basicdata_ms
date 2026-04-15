@@ -65,40 +65,11 @@ EOT;
 
 $advance_button = "";
 $advance_button = array();
+$button_img = "/smarty/templates/eshop/$templates/$skin/pub_images/MDB.png";
 
 if ($setlimit <> true) {
 
-/*
-	$button_img = "/smarty/templates/eshop/$templates/$skin/pub_images/admin_TeamSalary.png";
-
-	$advance_button[] = "<a $show_limit_disable class=\"link\" href=\"/?ch=employee_salary&fm=teamsalary\" title=\"基本薪資\" target=\"_top\"><div class=\"qbtn inline\"><img src=\"$button_img\"><br>基本薪資</div></a>";
-
-	$advance_button[] = "<a $show_limit_disable class=\"link\" href=\"/?ch=employee_bracket&fm=teamsalary\" title=\"勞健保級距\" target=\"_top\"><div class=\"qbtn inline\"><img src=\"$button_img\"><br>勞健保級距</div></a>";
-
-	$advance_button[] = "<a $show_limit_disable class=\"link\" href=\"/?ch=salary_expenses&fm=teamsalary\" title=\"薪資費用\" target=\"_top\"><div class=\"qbtn inline\"><img src=\"$button_img\"><br>薪資費用</div></a>";
-
-	$advance_button[] = "<a $show_limit_disable class=\"link\" href=\"/?ch=salary_adjustment&fm=teamsalary\" title=\"薪資調整\" target=\"_top\"><div class=\"qbtn inline\"><img src=\"$button_img\"><br>薪資調整</div></a>";
-
-	$advance_button[] = "<a $show_limit_disable class=\"link\" href=\"/?ch=salary_sheet&fm=teamsalary\" title=\"薪資表冊\" target=\"_top\"><div class=\"qbtn inline\"><img src=\"$button_img\"><br>薪資表冊</div></a>";
-
-	$advance_button[] = "<a $show_limit_disable class=\"link\" href=\"/?ch=salary_construction_inquiry&fm=teamsalary\" title=\"工地薪資拆分\" target=\"_top\"><div class=\"qbtn inline\"><img src=\"$button_img\"><br>工地薪資拆分</div></a>";
-
-	$advance_button[] = "<a $show_limit_disable class=\"link\" href=\"/?ch=salary_construction_inquiry2&fm=teamsalary\" title=\"查詢工地薪資\" target=\"_top\"><div class=\"qbtn inline\"><img src=\"$button_img\"><br>查詢工地薪資</div></a>";
-
-	
-	//if ($powerkey=="A") {
-
-
-	//}
-
-*/
-
-//	$advance_button[] = "<div class=\"w-100 p-2\"></div>";
-
-
-	$button_img = "/smarty/templates/eshop/$templates/$skin/pub_images/MDB.png";
-
-	$advance_button[] = "<button type=\"button\" class=\"btn btn-light p-2 m-1\" onclick=\"parent.openfancybox_edit('/index.php?pro_id=billing_method&t=請款方式&fm=items',640,'90%','');\" style=\"width:120px;\"><img src=\"$button_img\"><br>請款方式</button>";
+	// $advance_button[] = "<button type=\"button\" class=\"btn btn-light p-2 m-1\" onclick=\"parent.openfancybox_edit('/index.php?pro_id=billing_method&t=請款方式&fm=items',640,'90%','');\" style=\"width:120px;\"><img src=\"$button_img\"><br>請款方式123</button>";
 
 	$advance_button[] = "<button type=\"button\" class=\"btn btn-light p-2 m-1\" onclick=\"parent.openfancybox_edit('/index.php?pro_id=billing_percentage&t=請款占比％&fm=items',640,'96%','');\" style=\"width:120px;\"><img src=\"$button_img\"><br>請款占比％</button>";
 
@@ -137,7 +108,7 @@ EOT;
 $mess_title = "基本資料管理";
 
 
-$show_view=<<<EOT
+$show_view = <<<EOT
 <div class="w-100 m-auto p-1 mb-5 bg-white">
 	<div style="width:auto;padding: 5px;">
 		<div class="inline float-start me-1 mb-2">$left_menu</div>
@@ -146,6 +117,7 @@ $show_view=<<<EOT
 	</div>
 	<div class="w-100 p-3 text-center">
 		<div class="size20 weight pb-5">$mess_title</div>
+		<button type="button" class="btn btn-light p-2 m-1" onclick="openfancybox_edit('/index.php?ch=billing_method&pro_id=billing_method&fm=$fm',640,'90%','');" style="width:120px;"><img src="$button_img"><br>請款方式</button>
 		$show_advance_button
 	</div>
 </div>
