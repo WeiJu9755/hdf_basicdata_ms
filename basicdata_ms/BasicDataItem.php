@@ -117,7 +117,7 @@ $show_view = <<<EOT
 	</div>
 	<div class="w-100 p-3 text-center">
 		<div class="size20 weight pb-5">$mess_title</div>
-		<button type="button" class="btn btn-light p-2 m-1" onclick="openfancybox_edit('/index.php?ch=billing_method&pro_id=billing_method&fm=$fm',640,'90%','');" style="width:120px;"><img src="$button_img"><br>請款方式</button>
+		<button type="button" class="btn btn-light p-2 m-1" onclick="openfancybox_edit('/index.php?ch=billing_method&pro_id=billing_method&t=請款方式&fm=$fm',1500,'95%','');" style="width:120px;"><img src="$button_img"><br>請款方式</button>
 		$show_advance_button
 	</div>
 </div>

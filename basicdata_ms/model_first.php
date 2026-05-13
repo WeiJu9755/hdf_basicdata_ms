@@ -26,7 +26,7 @@ switch($ch) {
 	case 'billing_method':
 		$title = "請款方式";
 		$sid = "view01";
-		$modal = $m_location."/sub_modal/project/func07/basicdata_ms/items.php";
+		$modal = $m_location."/sub_modal/project/func07/basicdata_ms/billing_method.php";
 		include $modal;
 		$smarty->assign('show_center',$show_center);
 		$smarty->assign('xajax_javascript', $xajax->getJavascript('/xajax/'));
