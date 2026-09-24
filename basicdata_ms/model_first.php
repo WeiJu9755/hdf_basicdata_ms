@@ -47,6 +47,13 @@ switch($ch) {
 		$smarty->assign('show_center',$show_center);
 		$smarty->assign('xajax_javascript', $xajax->getJavascript('/xajax/'));
 		break;
+	case 'holiday_import':
+		$title = "匯入國定假日";
+		$sid = "view01";
+		$modal = $m_location."/sub_modal/project/func07/basicdata_ms/holiday_import.php";
+		include $modal;
+		$smarty->assign('show_center',$show_center);
+		break;
 	default:
 		if (empty($sid))
 			$sid = "mbpjitem";
